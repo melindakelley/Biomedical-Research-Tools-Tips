@@ -1,4 +1,8 @@
 <style>
+  .book-theme-switch[hidden] {
+    display: none;
+  }
+
   .book-theme-switch {
     display: flex;
     align-items: center;
@@ -11,21 +15,25 @@
     position: relative;
     width: 2.75rem;
     height: 1.5rem;
+    padding: 0;
     border: 1px solid #52716e;
     border-radius: 999px;
-    background: #52716e;
+    background: #dcebe9;
     cursor: pointer;
   }
 
   .book-theme-switch button::before {
     content: "";
     position: absolute;
-    top: 0.18rem;
-    left: 0.18rem;
+    top: 50%;
+    left: 0.2rem;
     width: 1rem;
     height: 1rem;
     border-radius: 50%;
     background: white;
+    box-shadow: 0 1px 3px #0005;
+    transform: translateY(-50%);
+    transition: transform 150ms ease;
   }
 
   .book-theme-switch button[aria-checked="true"] {
@@ -33,7 +41,12 @@
   }
 
   .book-theme-switch button[aria-checked="true"]::before {
-    transform: translateX(1.25rem);
+    transform: translate(1.25rem, -50%);
+  }
+
+  .book-theme-switch:has(button[aria-checked="false"]) span:first-child,
+  .book-theme-switch:has(button[aria-checked="true"]) span:last-child {
+    font-weight: 700;
   }
 </style>
 
