@@ -19,8 +19,7 @@ format:
     theme:
       light: cosmo
       dark: darkly
+    include-after-body: theme-switch.html
   pdf:
     documentclass: scrreprt
-
-
 
