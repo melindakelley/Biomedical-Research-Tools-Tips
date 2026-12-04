@@ -11,14 +11,22 @@ permissions:
   id-token: write
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: quarto render --to html
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: book-site-${{ github.run_attempt }}
           path: docs
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
       - uses: actions/deploy-pages@v4
+        with:
+          artifact_name: book-site-${{ github.run_attempt }}
