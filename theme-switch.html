@@ -68,18 +68,22 @@
     background: #8fd6cf14;
     color: #cfeeea;
   }
-  @media (min-width: 992px) {
+ @media (min-width: 992px) {
   #quarto-sidebar {
     padding-left: 84px !important;
-    background-image: url("navi-icons.png"),
+    background-image:
+      linear-gradient(to right,
+        color-mix(in srgb, var(--bs-body-bg) 35%, transparent) 0 78px,
+        transparent 78px),
+      url("navi-icons.png"),
       linear-gradient(to right,
         #0a5f5f09 0 78px,
         #0a5f5f29 78px 79px,
         transparent 79px);
-    background-size: 70px auto, 100% 100%;
-    background-position: 4px 24px, 0 0;
-    background-repeat: repeat-y, no-repeat;
-    background-attachment: local, scroll;
+    background-size: 100% 100%, 60px auto, 100% 100%;
+    background-position: 0 0, 9px 24px, 0 0;
+    background-repeat: no-repeat, repeat-y, no-repeat;
+    background-attachment: scroll, local, scroll;
   }
 }
 </style>
