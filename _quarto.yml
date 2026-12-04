@@ -16,7 +16,7 @@ bibliography: references.bib
 
 format:
   html:
-      theme:
+    theme:
       light: cosmo
       dark: darkly
   pdf:
