@@ -70,12 +70,16 @@
   }
   @media (min-width: 992px) {
   #quarto-sidebar {
-    padding-left: 90px !important;
-    background-image: url("navi-icons.png");
-    background-size: 100px auto;
-    background-position: 4px 24px;
-    background-repeat: repeat-y;
-    background-attachment: local;
+    padding-left: 84px !important;
+    background-image: url("navi-icons.png"),
+      linear-gradient(to right,
+        #0a5f5f09 0 78px,
+        #0a5f5f29 78px 79px,
+        transparent 79px);
+    background-size: 70px auto, 100% 100%;
+    background-position: 4px 24px, 0 0;
+    background-repeat: repeat-y, no-repeat;
+    background-attachment: local, scroll;
   }
 }
 </style>
