@@ -6,82 +6,114 @@
   .book-theme-switch {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    margin: 0.75rem 0 1rem;
-    font-size: 0.85rem;
+    justify-content: center;
+    gap: 0.6rem;
+    margin: 0.7rem 0 0.4rem;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid #0a5f5f40;
+    border-radius: 999px;
+    background: #0a5f5f0d;
+    color: #0a4747;
+    font-size: 0.92rem;
+    font-weight: 600;
   }
 
   .book-theme-switch button {
     position: relative;
-    width: 2.75rem;
-    height: 1.5rem;
+    flex: none;
+    width: 52px;
+    height: 28px;
     padding: 0;
-    border: 1px solid #52716e;
+    border: 0;
     border-radius: 999px;
-    background: #dcebe9;
+    background: #b9d6d3;
     cursor: pointer;
+    transition: background 0.2s ease;
   }
 
   .book-theme-switch button::before {
     content: "";
     position: absolute;
-    top: 50%;
-    left: 0.2rem;
-    width: 1rem;
-    height: 1rem;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
     border-radius: 50%;
-    background: white;
+    background: #fff;
     box-shadow: 0 1px 3px #0005;
-    transform: translateY(-50%);
-    transition: transform 150ms ease;
+    transition: transform 0.2s ease, background 0.2s ease;
   }
 
   .book-theme-switch button[aria-checked="true"] {
-    background: #0a5f5f;
+    background: #5fc4bb;
   }
 
   .book-theme-switch button[aria-checked="true"]::before {
-    transform: translate(1.25rem, -50%);
+    transform: translateX(24px);
+    background: #10191b;
   }
 
-  .book-theme-switch:has(button[aria-checked="false"]) span:first-child,
-  .book-theme-switch:has(button[aria-checked="true"]) span:last-child {
-    font-weight: 700;
+  .book-theme-switch button:focus-visible {
+    outline: 3px solid #257de0;
+    outline-offset: 2px;
+  }
+
+  .book-theme-switch:has(button[aria-checked="false"]) .book-theme-dark,
+  .book-theme-switch:has(button[aria-checked="true"]) .book-theme-light {
+    opacity: 0.55;
+  }
+
+  body.quarto-dark .book-theme-switch {
+    border-color: #8fd6cf59;
+    background: #8fd6cf14;
+    color: #cfeeea;
   }
 </style>
 
 <div class="book-theme-switch" hidden>
-  <span aria-hidden="true">☀ Light</span>
+  <span class="book-theme-light" aria-hidden="true">☀ Light</span>
   <button type="button" role="switch" aria-label="Dark mode"
-          aria-checked="false"></button><br>
-  <span aria-hidden="true">Dark ☾</span>
+          aria-checked="false"></button>
+  <span class="book-theme-dark" aria-hidden="true">Dark ☾</span>
 </div>
 
 <script>
-  document.addEventListener("DOMContentLoaded", () => {
+  function initializeBookThemeSwitch() {
     const control = document.querySelector(".book-theme-switch");
-    const search = document.querySelector("#quarto-sidebar .sidebar-search");
-    const header = document.querySelector("#quarto-sidebar .sidebar-header");
-    const anchor = search || header;
+    const anchor =
+      document.querySelector("#quarto-sidebar .sidebar-search") ||
+      document.querySelector("#quarto-sidebar .sidebar-header");
 
-    if (!anchor || typeof window.quartoToggleColorScheme !== "function") {
+    if (!control || !anchor ||
+        typeof window.quartoToggleColorScheme !== "function") {
       return;
     }
 
     const button = control.querySelector("button");
 
-    function updateSwitch() {
-      const dark = document.body.classList.contains("quarto-dark");
-      button.setAttribute("aria-checked", String(dark));
+    function syncSwitch() {
+      const isDark = document.body.classList.contains("quarto-dark");
+      button.setAttribute("aria-checked", String(isDark));
     }
 
     anchor.insertAdjacentElement("afterend", control);
+    syncSwitch();
     control.hidden = false;
-    button.addEventListener("click", () => window.quartoToggleColorScheme());
-    new MutationObserver(updateSwitch).observe(document.body, {
+
+    button.addEventListener("click", () => {
+      window.quartoToggleColorScheme();
+      syncSwitch();
+    });
+
+    new MutationObserver(syncSwitch).observe(document.body, {
       attributes: true,
       attributeFilter: ["class"]
     });
-    updateSwitch();
-  });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeBookThemeSwitch);
+  } else {
+    initializeBookThemeSwitch();
+  }
 </script>
