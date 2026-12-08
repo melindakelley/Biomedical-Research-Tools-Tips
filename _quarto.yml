@@ -8,8 +8,8 @@ project:
 book:
   title: "Biomedical Research: Tools & Tips for Scholarly Publication Projects"
   author: "M. Kelley"
-  date: "12/2026"
-    repo-url: https://github.com/melindakelley/Biomedical-Research-Tools-Tips
+    date: "12/2026"
+  repo-url: https://github.com/melindakelley/Biomedical-Research-Tools-Tips
   chapters:
     - index.qmd
     - intro.qmd
