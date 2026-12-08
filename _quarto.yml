@@ -4,6 +4,11 @@ project:
   resources:
     - navi-icons2.svg
 
+tools:
+- icon: github
+  href: https://github.com/melindakelley/Biomedical-Research-Tools-Tips
+  aria-label: GitHub repository
+
 book:
   title: "Biomedical Research: Tools & Tips for Scholarly Publication Projects"
   author: "M. Kelley"
