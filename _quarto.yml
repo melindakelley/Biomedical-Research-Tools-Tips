@@ -2,7 +2,7 @@ project:
   type: book
   output-dir: docs
   resources:
-    - navi-icons.png
+    - navi-icons2.svg
 
 book:
   title: "Cat"
