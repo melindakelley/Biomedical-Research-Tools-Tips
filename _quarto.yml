@@ -5,9 +5,9 @@ project:
     - navi-icons2.svg
 
 book:
-  title: "Cat"
-  author: "Norah Jones"
-  date: "12/4/2026"
+  title: "Biomedical Research Projects: Tips & Tools"
+  author: "M. Kelley"
+  date: "12/2026"
   chapters:
     - index.qmd
     - intro.qmd
