@@ -10,6 +10,7 @@ book:
   author: "M. Kelley"
   date: "12/2026"
   repo-url: https://github.com/melindakelley/Biomedical-Research-Tools-Tips
+  repo-actions: [issue]
   chapters:
     - index.qmd
     - intro.qmd
