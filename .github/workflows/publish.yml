@@ -17,10 +17,24 @@ jobs:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: quarto render --to html
+
+      - name: Prepare password page and book
+        env:
+          BOOK_GATE_FOLDER: ${{ vars.BOOK_GATE_FOLDER }}
+        run: |
+          if [[ ! "$BOOK_GATE_FOLDER" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Set BOOK_GATE_FOLDER to the 40-character hash."
+            exit 1
+          fi
+
+          mkdir -p "pages-output/$BOOK_GATE_FOLDER"
+          cp -a docs/. "pages-output/$BOOK_GATE_FOLDER/"
+          cp gate/index.html pages-output/index.html
+
       - uses: actions/upload-pages-artifact@v3
         with:
           name: book-site-${{ github.run_attempt }}
-          path: docs
+          path: pages-output
 
   publish:
     needs: build
