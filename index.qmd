@@ -2,5 +2,5 @@
 
 | The example | The method | The end product |
 |---|---|---|
-| CAUTI prevention in hospitalized adults | Systematic search development, testing, and translation | Database strategies that can be reviewed, rerun, and updated |
+| CAUTI prevention in hospitalized adults | Systematic search development, testing, and translation | Database strategies that can be reviewed, reproduced, and updated |
 
