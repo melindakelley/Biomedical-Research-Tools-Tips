@@ -6,3 +6,9 @@
 | **Build** | Find subject headings and keywords and combine them in a starting database. |
 | **Test** | Check whether the strategy retrieves known relevant studies and refine it where needed. |
 | **Translate and document** | Adapt the strategy for each database and save the searches as run. |
+
+This book shows how to develop, test, and document a systematic literature search. It follows one question throughout: What interventions help prevent catheter-associated urinary tract infections (CAUTI) in hospitalized adults? The example shows how decisions about what to search, which terms to use, and how to combine them affect the evidence a search retrieves.
+
+The chapters draw on Bramer and colleagues’ work on systematic searching. You’ll move from defining the question and choosing search concepts to finding subject headings and keywords, building a strategy, and checking whether it retrieves known relevant studies. The final chapters show how to adapt the strategy for other databases and document each search so it can be reviewed, rerun, or updated.
+
+The References section brings together the works by Bramer and colleagues and the other sources cited throughout the book.
