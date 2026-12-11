@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
-# Intro {.unnumbered}
 
-This is a Quarto book.
+| The example | The method | The end product |
+|---|---|---|
+| CAUTI prevention in hospitalized adults | Systematic search development, testing, and translation | Database strategies that can be reviewed, rerun, and updated |
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
