@@ -1,3 +1,7 @@
 # Summary
 
-In summary, this book has no content whatsoever.
+Using prevention of catheter-associated urinary tract infections (CAUTI) in hospitalized adults as a worked example, this book followed a systematic search from the research question to the final database strategies. Drawing on Bramer and colleagues’ approach, the chapters showed how to select search concepts, combine subject headings with keywords, and use known relevant studies to test and refine a search.
+
+The same process can be applied to other clinical questions. As you adapt a strategy for each database, record the full search as run, the database and platform, the search date, any limits, and the number of records retrieved. This documentation allows others to review your decisions and rerun or update the search.
+
+The References section includes Bramer and colleagues’ work and the other sources cited throughout the book.
