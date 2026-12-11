@@ -1,0 +1,47 @@
+# Mapping the CAUTI Prevention Literature
+
+**Mapping question.** What strategies have been studied for preventing catheter-associated urinary tract infection (CAUTI) in adult acute-care hospitals, where were they studied, and what outcomes were measured?
+
+This teaching map uses selected published sources. It illustrates how to organize the literature and develop a search. The entries do not represent a systematic search or a ranking of effectiveness.
+
+## Map by intervention and outcome
+
+| Intervention domain | What to look for | What to extract | Starting source |
+|---|---|---|---|
+| Avoid unnecessary insertion | Indication criteria, bladder scanning, perioperative protocols | Insertions, appropriateness, catheter utilization, CAUTI | [CDC recommendations](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html) |
+| Use alternatives to indwelling catheters | External collection devices, intermittent catheterization | Indwelling catheter use, CAUTI, skin injury, other device-related outcomes | [External urine-wicking device systematic review](https://pubmed.ncbi.nlm.nih.gov/38706216/) |
+| Improve insertion practices | Aseptic technique, training, meatal cleaning before insertion | Adherence, CAUTI, bacteriuria | [Fasugba et al. stepped-wedge trial](https://pubmed.ncbi.nlm.nih.gov/30987814/) |
+| Maintain the catheter during use | Closed drainage, unobstructed flow, maintenance audits | Adherence, drainage system breaks, CAUTI | [SHEA acute-care guidance](https://pubmed.ncbi.nlm.nih.gov/37620117/) |
+| Shorten catheter duration | Daily review, reminders, stop orders, nurse-driven removal | Catheter-days, time to removal, reinsertion, CAUTI | [Meddings et al. systematic review](https://pubmed.ncbi.nlm.nih.gov/20673003/) |
+| Implement a unit or hospital bundle | Multiple catheter practices, staff education, audit and feedback, safety culture | Bundle components, adherence, utilization and CAUTI by unit type | [Saint et al. acute-care program](https://doi.org/10.1056/NEJMoa1504906) |
+| Improve urine culture stewardship | Culture indications, order changes, education and feedback | Culture ordering, reported CAUTI, antibiotic use, safety outcomes if measured | [Luu et al. quality improvement study](https://pubmed.ncbi.nlm.nih.gov/33020804/) |
+
+## Try mapping two papers
+
+### A hospital-wide bundle
+
+Open the [Saint et al. study](https://doi.org/10.1056/NEJMoa1504906). Which tags would you assign, and which setting distinction would you carry into your extraction?
+
+::: {.callout-note collapse="true"}
+### Reveal one way to code it
+
+Assign **Multicomponent implementation** as the primary domain. Add component tags for practices the intervention explicitly targeted, such as appropriate use, insertion, and maintenance. Capture ICU and non-ICU findings separately when reported. Keep one study ID so the same study can appear under several tags without inflating the total study count.
+:::
+
+### A decline in reported CAUTI after a culture-ordering intervention
+
+Open the [Luu et al. study](https://pubmed.ncbi.nlm.nih.gov/33020804/). Where does it belong, and what outcomes does it report?
+
+::: {.callout-note collapse="true"}
+### Reveal one way to code it
+
+Assign **Urine culture stewardship**. Extract inpatient urine culture orders and the CAUTI standardized infection ratio as separate outcomes. Since a culture-ordering intervention can change which events are detected, record surveillance definitions and any independently measured patient outcomes when interpreting the change.
+:::
+
+## Build the full map
+
+Search MEDLINE, Embase, and CINAHL using controlled vocabulary and text words for urinary catheterization, CAUTI, and the intervention domains above. Run targeted searches for alternatives, catheter utilization, and culture stewardship because relevant papers may describe those outcomes without mentioning CAUTI. Use the CDC and SHEA guidance to harvest terminology and references.
+
+For each included study, record the study ID, setting, design, intervention and component tags, comparator, outcome definition, denominator, and follow-up. Keep infection measures, process measures, and balancing measures in separate fields. For example, distinguish CAUTI per 1,000 catheter-days, catheter-days per patient-days, and recatheterization after removal. Chart reviews and guidance alongside the primary evidence using a source-type field so they can support interpretation without being counted as additional primary studies.
+
+Summarize study counts in a matrix with intervention domains as rows and settings as columns. Use the outcome fields to distinguish a cell with studies that track catheter use alone from a cell with studies that also report CAUTI. Treat an empty cell as a question for the completed search.
