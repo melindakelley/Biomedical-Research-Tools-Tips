@@ -1,8 +1,7 @@
 # Introduction
 
-| What interventions help prevent catheter-associated urinary tract infections (CAUTI) in hospitalized adults?
-
 A research question describes the evidence you want to find. A search strategy turns selected parts of that question into terms a database can retrieve. The chapters follow the decisions involved in making that translation.
+Clincal Question: What interventions help prevent catheter-associated urinary tract infections (CAUTI) in hospitalized adults?
 
 | Stage | What you’ll do |
 |---|---|
