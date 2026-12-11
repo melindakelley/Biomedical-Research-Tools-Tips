@@ -15,21 +15,21 @@ book:
     - index.qmd
     - intro.qmd
     - summary.qmd
-    - cauti-search/01-question.qmd
-    - cauti-search/02-eligible-reports.qmd
-    - cauti-search/03-concepts.qmd
-    - cauti-search/04-select-elements.qmd
-    - cauti-search/05-database.qmd
-    - cauti-search/06-search-log.qmd
-    - cauti-search/07-index-terms.qmd
-    - cauti-search/08-entry-terms.qmd
-    - cauti-search/09-text-variants.qmd
-    - cauti-search/10-syntax.qmd
-    - cauti-search/11-optimize.qmd
-    - cauti-search/12-evaluate.qmd
-    - cauti-search/13-errors.qmd
-    - cauti-search/14-translate.qmd
-    - cauti-search/15-retest.qmd
+    - 01-question.qmd
+    - 02-eligible-reports.qmd
+    - 03-concepts.qmd
+    - 04-select-elements.qmd
+    - 05-database.qmd
+    - 06-search-log.qmd
+    - 07-index-terms.qmd
+    - 08-entry-terms.qmd
+    - 09-text-variants.qmd
+    - 10-syntax.qmd
+    - 11-optimize.qmd
+    - 12-evaluate.qmd
+    - 13-errors.qmd
+    - 14-translate.qmd
+    - 15-retest.qmd
     - references.qmd
 
 bibliography: references.bib
