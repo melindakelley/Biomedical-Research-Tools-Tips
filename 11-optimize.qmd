@@ -1,0 +1,14 @@
+# Optimize by comparing headings and text
+
+**Bramer step 11 of 15.** Read the numbered section on optimization under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+For the urinary catheter block make two sets. **H** contains the current controlled vocabulary. **T** contains the current text words. Intersect both comparisons with the same other required block, if any, to keep the review context consistent.
+
+| Comparison | Inspect | Candidate revision |
+|---|---|---|
+| H NOT T | Titles, abstracts, author keywords | Add missing text variants |
+| T NOT H | Index terms on relevant indexed records | Add missing headings where appropriate |
+
+Some records in T NOT H may lack indexing. Record that observation separately. When adding terms, compare the expanded query against its previous version and inspect newly retrieved records. Use NOT for these diagnostic comparisons.
+
+**Output.** An optimization log listing the candidate, evidence from the comparison, and the resulting change.

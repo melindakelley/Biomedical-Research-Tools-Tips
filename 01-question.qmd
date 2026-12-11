@@ -1,0 +1,9 @@
+# Define the review question
+
+**Bramer step 1 of 15.** Read the numbered section on focused question under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+**Working question.** What approaches have been evaluated to prevent CAUTI or reduce exposure to indwelling urinary catheters in adult acute-care hospitals, and which outcomes did investigators measure?
+
+Specify adults in acute care, indwelling urethral catheters or alternatives intended to reduce their use, and outcomes such as CAUTI, catheter utilization, and balancing measures. Decide before searching whether urine culture stewardship is eligible. For this exercise it is, with its own intervention tag and outcome fields.
+
+**Output.** A question and a short scope statement. Ask whether the wording accommodates studies that report catheter-days and never measure infection.

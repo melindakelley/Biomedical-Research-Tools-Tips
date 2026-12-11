@@ -1,0 +1,9 @@
+# Choose which concepts to search
+
+**Bramer step 4 of 15.** Read the numbered section on selection of search elements under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Use two routes as the starting design. Route A searches explicit CAUTI language. Route B pairs urinary catheter language with prevention and utilization terms. Merge routes with OR. Consider a focused route for culture stewardship if known eligible reports are missed. Start by screening for age and setting because those details can be absent from titles, abstracts, or indexing.
+
+**Try it.** Compare a route that requires CAUTI with the combined routes. Inspect studies unique to the combined version and look for eligible removal or alternative-device studies reporting utilization.
+
+**Output.** A route diagram or Boolean outline and a short rationale for each required block.

@@ -1,0 +1,9 @@
+# Harvest thesaurus synonyms
+
+**Bramer step 8 of 15.** Read the numbered section on thesaurus synonyms under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Use thesaurus entry terms as candidates for free-text searching. For example, [Catheter-Related Infections](https://www.ncbi.nlm.nih.gov/mesh/68055499) lists both catheter-related and catheter-associated infection variants. Those phrases are broad, so test them alongside urinary language. Keep catheterization terms from the device concept in their own block.
+
+**Try it.** Copy candidate terms to the log, then mark each as usable on its own, usable with context, or too broad. Record its source so you can distinguish thesaurus variants from terms found in papers.
+
+**Output.** A synonym inventory grouped by concept and marked for testing.

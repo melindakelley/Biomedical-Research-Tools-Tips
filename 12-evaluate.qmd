@@ -1,0 +1,9 @@
+# Evaluate initial retrieval
+
+**Bramer step 12 of 15.** Read the numbered section on evaluation of initial results under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Build a small benchmark across intervention types. Use [Fasugba et al.](https://pubmed.ncbi.nlm.nih.gov/30987814/) for insertion, [Luu et al.](https://pubmed.ncbi.nlm.nih.gov/33020804/) for stewardship, and [Saint et al.](https://doi.org/10.1056/NEJMoa1504906) for a bundle. Add an independently identified removal or alternative-device study before the final check.
+
+For every expected record, confirm it exists in the database, test whether the full query retrieves it, and isolate the failing block when it does not. Inspect a sample of apparently irrelevant records to spot systematic noise. Treat the benchmark as a diagnostic check, with overall recall still unknown.
+
+**Output.** A table with record ID, intervention, indexed status, retrieved status, and reason for each miss.

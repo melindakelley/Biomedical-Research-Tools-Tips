@@ -1,0 +1,15 @@
+# Identify candidate search concepts
+
+**Bramer step 3 of 15.** Read the numbered section on key concepts under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+| Concept | Candidate language |
+|---|---|
+| Indwelling urinary catheter | Urinary catheter, urethral catheter, Foley catheter |
+| Catheter-associated infection | CAUTI, catheter-associated urinary tract infection, catheter-related urinary infection |
+| Intervention or exposure reduction | Stop orders, removal protocols, catheter utilization, external urine collection |
+| Setting | Acute care, ICU, ward |
+| Diagnostic stewardship | Urine culture order, reflex culture, diagnostic stewardship |
+
+Mark the first three as candidates for database blocks. Keep the setting descriptors available for testing, and consider a separate stewardship search.
+
+**Output.** A concept inventory. Explain which concepts describe eligibility and which are likely to appear in searchable fields.

@@ -1,0 +1,9 @@
+# Retest, iterate, and document the handoff
+
+**Bramer step 15 of 15.** Read the numbered section on testing and iteration under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Verify each translated query with records known to be covered in that source. Check references and citing papers for eligible studies missed by the databases. When a missed study is indexed, diagnose why and consider a revision. Save final queries, exact run dates, limits, counts, and exports. Preserve all source labels through deduplication.
+
+For export management, read **Methods** in [Bramer et al. 2016 on EndNote deduplication](https://pubmed.ncbi.nlm.nih.gov/27366130/). For a later rerun, read **Methods** in [Bramer and Bain 2017 on updating searches in EndNote](https://pubmed.ncbi.nlm.nih.gov/28670219/). These papers cover tasks that follow strategy development.
+
+**Output.** A documented search handoff and a deduplicated set for screening. After screening, chart each included study’s intervention, setting, and outcome using intervention domains informed by the review question and [SHEA acute-care guidance](https://pubmed.ncbi.nlm.nih.gov/37620117/).

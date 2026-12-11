@@ -1,0 +1,9 @@
+# Find controlled vocabulary
+
+**Bramer step 7 of 15.** Read the numbered section on index terms under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Inspect [Urinary Catheterization](https://www.ncbi.nlm.nih.gov/mesh/68014546) and [Catheter-Related Infections](https://www.ncbi.nlm.nih.gov/mesh/68055499) in the MeSH Browser. Read scope notes and tree positions, then check the MeSH terms on indexed seed records. The infection heading covers catheter infections beyond the urinary tract, so test it paired with a urinary catheter concept.
+
+**Try it.** Search each heading separately and inspect a sample. Record when an exploded heading retrieves irrelevant records and whether changing explosion would lose likely eligible reports.
+
+**Output.** A heading list with scope, explosion decisions, and an example indexed record for each retained heading.

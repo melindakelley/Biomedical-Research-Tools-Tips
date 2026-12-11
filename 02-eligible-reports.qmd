@@ -1,0 +1,12 @@
+# Describe eligible reports
+
+**Bramer step 2 of 15.** Read the numbered section on eligible articles under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+| Dimension | Teaching eligibility rule |
+|---|---|
+| Setting | Adult acute-care hospital units, including ICUs and wards. Mixed populations qualify when eligible data are separable. |
+| Intervention | Insertion avoidance, alternatives, insertion or maintenance practice, removal, bundles, or urine culture stewardship. |
+| Outcomes | CAUTI, catheter use or duration, relevant care processes, or intervention-related harms. |
+| Evidence | Primary evaluations, including trials and quality improvement studies. Use guidelines and reviews for term and citation harvesting. |
+
+**Output.** Eligibility rules and examples. A baseline study describing CAUTI rates without evaluating a strategy is outside this teaching scope. A nurse-driven removal project reporting catheter-days alone qualifies.

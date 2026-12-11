@@ -1,0 +1,13 @@
+# Document search development
+
+**Bramer step 6 of 15.** Read the numbered section on search documentation under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Keep a dated, editable search log. Save a copy of each exact query as run, along with its platform, date, limits, and result count. Record one reason for every revision. Prepare a single-line copy of each query for easy reuse, as Bramer describes.
+
+| Version | Platform | Change | Count | Decision |
+|---|---|---|---|---|
+| v0.1 | PubMed | Explicit CAUTI route | Enter after running | Baseline |
+| v0.2 | PubMed | Add utilization route | Enter after running | Inspect records unique to v0.2 |
+| v0.3 | PubMed | Revise based on seed checks | Enter after running | Document reason |
+
+**Output.** A versioned log and a folder for search exports. For a book hosted on GitHub, use the teaching log or a sanitized copy.

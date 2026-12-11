@@ -1,0 +1,13 @@
+# Write the first platform-specific query
+
+**Bramer step 10 of 15.** Read the numbered section on platform syntax under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Bramer et al. build the Boolean and field-code structure first. In PubMed, put synonyms in OR groups and use AND between distinct concepts. This draft illustrates the two routes and is ready for testing and refinement.
+
+```text
+(CAUTI[tiab] OR CAUTIs[tiab] OR "catheter-associated urinary tract infection"[tiab] OR "catheter-associated urinary tract infections"[tiab]) OR (("Urinary Catheterization"[MeSH Terms] OR "urinary catheter"[tiab] OR "urinary catheters"[tiab] OR Foley[tiab]) AND ("Catheter-Related Infections"[MeSH Terms] OR "catheter removal"[tiab] OR "catheter use"[tiab] OR "catheter utilization"[tiab] OR "urine culture stewardship"[tiab]))
+```
+
+Run it and inspect Search Details for phrase and field behavior. Test the routes independently in search history to see what each contributes.
+
+**Output.** An exact query, its date, count, and observed warnings. Record these after running it.

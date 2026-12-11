@@ -1,0 +1,9 @@
+# Choose a starting database and interface
+
+**Bramer step 5 of 15.** Read the numbered section on starting database and interface under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Start in **PubMed** for this teaching example. Confirm that its record display and MeSH Browser let you inspect candidate headings and recognized text. Record PubMed as the platform and describe its coverage accurately when reporting the search.
+
+Plan to evaluate Embase and CINAHL for additional coverage. Select final sources using topic coverage, unique eligible yield where measurable, and access. In [Bramer et al. 2017](https://pubmed.ncbi.nlm.nih.gov/29208034/), read **Methods** and **Results** for how the authors assessed database combinations across reviews. Use that study to inform the decision for this topic.
+
+**Output.** A source plan naming each database, interface, and reason for inclusion.

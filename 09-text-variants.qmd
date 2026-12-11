@@ -1,0 +1,9 @@
+# Add variants from the literature
+
+**Bramer step 9 of 15.** Read the numbered section on term variations under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Harvest wording from titles, abstracts, and author keywords. Start with [Saint et al.](https://doi.org/10.1056/NEJMoa1504906), [Fasugba et al.](https://pubmed.ncbi.nlm.nih.gov/30987814/), and [Luu et al.](https://pubmed.ncbi.nlm.nih.gov/33020804/). Candidate phrases include **meatal cleaning**, **diagnostic stewardship**, **catheter use**, and **removal protocol**. Check spelling variants such as catheterization and catheterisation, acronyms such as CAUTI, and device-specific phrases such as urine wicking.
+
+**Try it.** Add one candidate at a time and inspect what it retrieves beyond the current query. Retain terms based on useful retrieval and document ambiguous matches.
+
+**Output.** A tested free-text list with provenance and inclusion decisions.

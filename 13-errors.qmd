@@ -1,0 +1,9 @@
+# Check syntax and logic
+
+**Bramer step 13 of 15.** Read the numbered section on error checking under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Review parentheses, field tags, Boolean operators, spelling, truncation, limits, and whether every planned route is present. Check that a broad OR group has not escaped its parentheses and that any AND conditions apply only to their intended route.
+
+**Try it.** Have a second searcher review the question, query, and benchmark results. Resolve comments in the log and rerun the full search after edits.
+
+**Output.** A review log with each issue, disposition, and the version approved for translation. Bramer discusses error checking and points readers to PRESS for structured peer review.

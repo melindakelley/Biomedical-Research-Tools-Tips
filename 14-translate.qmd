@@ -1,0 +1,9 @@
+# Translate the tested strategy
+
+**Bramer step 14 of 15.** Read the numbered section on database translation under *Creating a Systematic Search Strategy* in [Bramer WM, de Jonge GB, Rethlefsen ML, Mast F, Kleijnen J. J Med Libr Assoc. 2018;106(4):531–541](https://doi.org/10.5195/jmla.2018.283). See the corresponding step in the paper’s supplementary example.
+
+Carry the concept logic from PubMed to Ovid Embase or EBSCOhost CINAHL. Re-map MeSH to Emtree or CINAHL Headings using the target thesaurus. Check scope and explosion, then adapt fields, phrases, truncation, and proximity operators using the target interface. For example, PubMed's `[tiab]` is platform-specific. In Ovid, you can use `.ti,ab.` for title and abstract, and account for keyword fields separately where appropriate.
+
+**Try it.** Translate the urinary catheter block and test it independently. Then confirm expected record retrieval and inspect how the combined routes behave on the new platform.
+
+**Output.** A per-platform strategy plus a change log for headings, fields, and any concept changes.
