@@ -6,7 +6,8 @@ project:
 
 
 book:
-  title: "From Clinical Question to Search Strategy: A Step-by-Step Guide to Systematic Literature Searching"
+  title: "From Clinical Question to Search Strategy"
+  subtitle: "A Step-by-Step Guide to Systematic Literature Searching"
   author: "M. Kelley"
   date: "12/1/2026"
   repo-url: https://github.com/melindakelley/Biomedical-Research-Tools-Tips
