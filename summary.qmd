@@ -1,10 +1,16 @@
 # Summary
 
-The CAUTI example shows how a search strategy changes as you examine what it retrieves. A relevant article may reveal a keyword you missed. A missing article may point to an indexing difference or a search concept that narrowed the results too far.
-What to save for each database
-- [ ] Database and search platform
-- [ ] Full strategy exactly as run
-- [ ] Date searched
-- [ ] Limits or filters applied
-- [ ] Number of records retrieved
-Record why you made major revisions while those decisions are still fresh. Together, the search record and revision notes give readers a way to review, rerun, or update your work.
+
+This book used a question about preventing catheter-associated urinary tract infections (CAUTI) in hospitalized adults to show how a systematic search develops from an initial question into a set of documented database strategies. Drawing on Bramer and colleagues’ approach, the chapters followed the decisions that shape what a search retrieves.
+
+| Stage | What to carry into your next search |
+|---|---|
+| **Define the question** | Identify what evidence would answer it and which concepts the search needs to capture. |
+| **Build the strategy** | Combine subject headings and keywords in a starting database. |
+| **Test and refine** | Check whether the search finds known relevant studies. When a study is missing, examine its wording and indexing before deciding what to revise. |
+| **Translate the strategy** | Adapt subject headings, field codes, and syntax for each database and search platform. |
+| **Document the search** | Save the full strategy as run, the database and platform, the search date, any limits, and the number of records retrieved. |
+
+::: {.callout-tip title="Record why the search changed"}
+Keep a brief note alongside each major revision. For example, if you add a keyword after examining a study the first search missed, record which study prompted the change. These notes help others understand your decisions when they review, rerun, or update the search.
+:::
