@@ -19,3 +19,35 @@ A clinical question describes the evidence you want to find. Building a search m
 | **Document** | Record the searches as run so they can be reviewed, rerun, or updated. |
 
 By the end of the book, you’ll have a process you can apply to another clinical or research question. The **References** section lists the works by Bramer and colleagues and the other sources cited in the chapters.
+
+
+<style>
+#title-block-header h1.title {
+  color: var(--bs-emphasis-color, #174d52);
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-weight: 750;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  max-width: 20ch;
+}
+
+#title-block-header .subtitle {
+  color: var(--bs-secondary-color, #516568);
+  font-size: 1.15rem;
+  line-height: 1.45;
+  margin-top: 0.65rem;
+}
+
+#title-block-header .quarto-title::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 3px;
+  margin-top: 1rem;
+  background-color: #579c97;
+}
+
+[data-bs-theme="light"] #title-block-header h1.title {
+  color: #174d52;
+}
+</style>
